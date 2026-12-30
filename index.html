@@ -156,7 +156,7 @@ footer{padding:30px 0 60px;color:var(--muted);font-size:14px}
 .note.ok{background:var(--ok-bg)} .note.ok b{color:var(--ok)}
 .product.best{border:2px solid color-mix(in srgb,var(--ok) 55%,transparent)}
 tr.hl td{background:color-mix(in srgb,var(--ok) 8%,transparent)}
-#soon{padding-top:8px}
+#soon{padding-top:8px;display:grid;gap:14px}
 .wide{grid-column:1/-1;padding:24px 26px 26px;border-top:1px solid var(--line);display:grid;gap:18px}
 .cando{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .cando>div{background:var(--card2);border-radius:16px;padding:16px 18px 17px}
@@ -181,7 +181,7 @@ section>.fineprint{margin-top:12px}
 <header>
   <div class="eyebrow rise"><i></i>Проверено 30 декабря 2026 · реалы пересчитаны в $ по курсу ЦБ Бразилии</div>
   <h1 class="rise d1">Умные очки с экраном: что умеют, сколько стоят и&nbsp;где купить для Рио</h1>
-  <p class="lead rise d2">Все модели здесь — с экраном прямо в линзе. Они показывают сообщения, перевод, подсказки и маршрут, а не только снимают. По каждой модели: что умеет, чего не умеет, цена и где купить — сначала в Бразилии с доставкой в Рио, а если там нет, то в США.</p>
+  <p class="lead rise d2">Все модели здесь — с экраном прямо в линзе. Они показывают сообщения, перевод, подсказки и маршрут, а не только снимают. По каждой модели: что умеет, чего не умеет, цена и где купить.</p>
 
   <div class="verdict ok rise d3">
     <p class="big">Коротко: в Рио можно заказать четыре модели — Meta Ray-Ban Display, Rokid Glasses, INMO GO3 и Even G2.</p>
@@ -189,7 +189,7 @@ section>.fineprint{margin-top:12px}
       <li><span class="dot ok">✓</span><span>Все четыре есть у бразильского магазина <b>BR Metaverso</b>, доставка в Рио бесплатная (проверено в корзине). Но очки везут под заказ, и они в 1,5–2,3 раза дороже, чем в США.</span></li>
       <li><span class="dot ok">✓</span><span><b>INMO GO3</b> — единственные очки, которые производитель сам отправляет в Рио: $623 плюс $30 за доставку.</span></li>
       <li><span class="dot no">✕</span><span><b>RayNeo X3 Pro</b> продаются только в США — $1&nbsp;299.</span></li>
-      <li><span class="dot warn">!</span><span><b>INMO Air 3</b> и <b>Vuzix Blade 2</b> официально больше не продаются. Их можно найти только у частных продавцов, например на eBay.</span></li>
+      <li><span class="dot warn">!</span><span><b>INMO Air 3</b> и <b>Vuzix Blade 2</b> производители больше не продают — купить можно только у частных продавцов.</span></li>
     </ul>
   </div>
 </header>
@@ -201,7 +201,6 @@ section>.fineprint{margin-top:12px}
   </div>
   <div class="chooser">
     <a class="choice rise" href="#meta"><b>Цветной экран, камера, звонки и сообщения</b><span>Видеозвонки, ответы в WhatsApp, фото с видоискателем, управление жестами.</span><em>Meta Ray-Ban Display →</em></a>
-    <a class="choice rise d1" href="#inmo-air3"><b>Почти компьютер: Android и приложения</b><span>Google Play и Chrome прямо в очках, цветная картинка перед обоими глазами.</span><em>INMO Air 3 →</em></a>
     <a class="choice rise d2" href="#rayneo"><b>Цветная картинка в обоих глазах</b><span>Gemini, перевод, навигация и AR-приложения поверх реального мира.</span><em>RayNeo X3 Pro →</em></a>
     <a class="choice rise" href="#rokid"><b>Помощник с камерой: перевод и суфлёр</b><span>Зелёный текст перед глазами, ChatGPT и Gemini, камера 12&nbsp;Мп.</span><em>Rokid Glasses →</em></a>
     <a class="choice rise d1" href="#inmo-go3"><b>Проще всего получить в Рио</b><span>Производитель сам отправляет в Рио, дешевле остальных.</span><em>INMO GO3 →</em></a>
@@ -216,12 +215,10 @@ section>.fineprint{margin-top:12px}
       <thead><tr><th>Модель</th><th>Экран</th><th>Камера</th><th>Цена в США</th><th>В Бразилии</th></tr></thead>
       <tbody>
         <tr><td><a href="#meta">Meta Ray-Ban Display</a></td><td data-l="Экран">Цветной, в правой линзе</td><td data-l="Камера">12&nbsp;Мп</td><td data-l="Цена в США">$799</td><td data-l="В Бразилии"><span class="pill ok">✓ $1&nbsp;826 (R$&nbsp;10&nbsp;369)</span></td></tr>
-        <tr><td><a href="#inmo-air3">INMO Air 3</a></td><td data-l="Экран">Цветной, обе линзы</td><td data-l="Камера">16&nbsp;Мп</td><td data-l="Цена в США">Была $1&nbsp;099, снята с продажи</td><td data-l="В Бразилии"><span class="pill no">✕ Нет</span></td></tr>
         <tr><td><a href="#rayneo">RayNeo X3 Pro</a></td><td data-l="Экран">Цветной, обе линзы</td><td data-l="Камера">12&nbsp;Мп</td><td data-l="Цена в США">$1&nbsp;299</td><td data-l="В Бразилии"><span class="pill no">✕ Нет</span></td></tr>
         <tr><td><a href="#rokid">Rokid Glasses</a></td><td data-l="Экран">Зелёный, обе линзы</td><td data-l="Камера">12&nbsp;Мп</td><td data-l="Цена в США">$599,99</td><td data-l="В Бразилии"><span class="pill ok">✓ $1&nbsp;091 (R$&nbsp;6&nbsp;197)</span></td></tr>
         <tr class="hl"><td><a href="#inmo-go3">INMO GO3</a></td><td data-l="Экран">Зелёный, обе линзы</td><td data-l="Камера">8&nbsp;Мп</td><td data-l="Цена в США">$623</td><td data-l="В Бразилии"><span class="pill ok">✓ $623 + $30 от INMO</span></td></tr>
         <tr><td><a href="#even">Even G2</a></td><td data-l="Экран">Зелёный</td><td data-l="Камера">Нет</td><td data-l="Цена в США">$599</td><td data-l="В Бразилии"><span class="pill ok">✓ $1&nbsp;811 (R$&nbsp;10&nbsp;287)</span></td></tr>
-        <tr><td><a href="#vuzix">Vuzix Blade 2</a></td><td data-l="Экран">Экран-волновод</td><td data-l="Камера">8&nbsp;Мп</td><td data-l="Цена в США">Была $1&nbsp;299,99, снята с продажи</td><td data-l="В Бразилии"><span class="pill no">✕ Нет</span></td></tr>
       </tbody>
     </table>
   </div>
@@ -285,51 +282,6 @@ section>.fineprint{margin-top:12px}
           <a class="btn" href="https://www.ebay.com/sch/i.html?_nkw=meta+ray-ban+display+neural+band" target="_blank" rel="noopener">Поиск на eBay</a>
         </div>
         <p class="fineprint">На Amazon.com этих очков нет: поиск выдаёт только книги-инструкции. Предложения на eBay я не проверяла.</p>
-      </div>
-    </div>
-  </article>
-
-  <!-- INMO Air 3 -->
-  <article class="product rise" id="inmo-air3" data-gallery="air3">
-    <div class="gallery">
-      <button class="shot" type="button" data-i="0" aria-label="Увеличить фото"><img src="img/air3-1.jpg" alt="Человек в очках INMO Air 3" width="800" height="511" loading="lazy"></button>
-      <div class="thumbs">
-        <button class="thumb cover" type="button" data-i="0" aria-label="INMO Air 3"><img src="img/air3-1.jpg" alt="" loading="lazy"></button>
-      </div>
-    </div>
-    <div class="info">
-      <div><span class="pill warn">Официально больше не продаётся</span></div>
-      <div>
-        <div class="brand">INMO</div>
-        <h3>INMO Air 3 — Android-компьютер в очках</h3>
-        <p class="sub">Цветная картинка Full HD перед обоими глазами и полноценный Android&nbsp;14 с Google Play: на очки ставятся обычные приложения. Пульт-кольцо идёт в комплекте.</p>
-      </div>
-      <div class="price">$1&nbsp;099<small>Цена на старте продаж в 2025 году, по данным обзоров. Сейчас на сайте INMO этой модели нет.</small></div>
-    </div>
-    <div class="wide">
-      <div class="cando">
-        <div class="yes"><h4>Умеют</h4><ul>
-          <li>Цветная картинка 1080p перед обоими глазами.</li>
-          <li>Android&nbsp;14 с Google Play и Chrome. По данным INMO, работает больше 90&nbsp;% приложений для Android.</li>
-          <li>Работают сами, без телефона.</li>
-          <li>Камера 16&nbsp;Мп.</li>
-          <li>Управление кольцом-пультом.</li>
-        </ul></div>
-        <div class="no"><h4>Не умеют и минусы</h4><ul>
-          <li>Батарея — слабое место, на неё жалуются в обзорах.</li>
-          <li>INMO убрала модель с сайта: ссылка на Air 3 ведёт на главную страницу, в магазине осталась только GO3.</li>
-          <li>В Бразилии я их не нашла: в BR Metaverso страницы Air 3 удалены, на бразильском AliExpress их нет.</li>
-        </ul></div>
-      </div>
-      <div class="buy">
-        <h4>Купить в Бразилии</h4>
-        <p class="fineprint">Нет продавцов.</p>
-        <h4>Купить в США</h4>
-        <div class="btns">
-          <a class="btn" href="https://www.ebay.com/sch/i.html?_nkw=inmo+air3" target="_blank" rel="noopener">Поиск на eBay</a>
-          <a class="btn" href="https://www.aliexpress.us/w/wholesale-inmo-air3.html" target="_blank" rel="noopener">Поиск на AliExpress</a>
-        </div>
-        <div class="note warn"><b>Только частные продавцы</b>Цену, гарантию и доставку в Рио у них я не проверяла.</div>
       </div>
     </div>
   </article>
@@ -465,7 +417,7 @@ section>.fineprint{margin-top:12px}
         </ul></div>
         <div class="no"><h4>Не умеют и минусы</h4><ul>
           <li>Экран одноцветный — только зелёный текст и значки.</li>
-          <li>Работают на простой системе RTOS (так указано в карточке INMO на Amazon), а не на Android, как Air 3. Приложения из Google Play на них не поставить.</li>
+          <li>Работают на простой системе RTOS (так указано в карточке INMO на Amazon), а не на Android: приложения из Google Play на них не поставить.</li>
         </ul></div>
       </div>
       <div class="buy">
@@ -532,57 +484,16 @@ section>.fineprint{margin-top:12px}
     </div>
   </article>
 
-  <!-- Vuzix -->
-  <article class="product rise" id="vuzix" data-gallery="vuzix">
-    <div class="gallery">
-      <button class="shot" type="button" data-i="0" aria-label="Увеличить фото"><img src="img/vb2-1.jpg" alt="Работник в очках Vuzix Blade 2" width="768" height="768" loading="lazy"></button>
-      <div class="thumbs">
-        <button class="thumb cover" type="button" data-i="0" aria-label="Vuzix Blade 2"><img src="img/vb2-1.jpg" alt="" loading="lazy"></button>
-      </div>
-    </div>
-    <div class="info">
-      <div><span class="pill warn">Официально больше не продаётся</span></div>
-      <div>
-        <div class="brand">Vuzix</div>
-        <h3>Vuzix Blade 2 — рабочие очки для предприятий</h3>
-        <p class="sub">Вышли в 2022 году. Их сделали для работы: инструкции перед глазами в медицине, строительстве, охране.</p>
-      </div>
-      <div class="price">$1&nbsp;299,99<small>Цена на старте продаж в 2022 году</small></div>
-    </div>
-    <div class="wide">
-      <div class="cando">
-        <div class="yes"><h4>Умеют</h4><ul>
-          <li>Показывают картинку на экране-волноводе в линзе.</li>
-          <li>Android&nbsp;11 и рабочие программы: MS Teams, Zoom, TeamViewer.</li>
-          <li>Камера 8&nbsp;Мп.</li>
-          <li>Это ещё и защитные очки: сертификат ANSI Z87.1 и защита от ультрафиолета.</li>
-        </ul></div>
-        <div class="no"><h4>Не умеют и минусы</h4><ul>
-          <li>Это не очки на каждый день: Vuzix сделала их для предприятий.</li>
-          <li>Официально больше не продаются: ссылка на сайте Vuzix ведёт на рабочие очки LX1 и M400.</li>
-          <li>В Бразилии я их не нашла.</li>
-        </ul></div>
-      </div>
-      <div class="buy">
-        <h4>Купить в Бразилии</h4>
-        <p class="fineprint">Нет продавцов.</p>
-        <h4>Купить в США</h4>
-        <div class="btns">
-          <a class="btn" href="https://www.ebay.com/sch/i.html?_nkw=vuzix+blade+2" target="_blank" rel="noopener">Поиск на eBay</a>
-        </div>
-        <p class="fineprint">Только частные продавцы, их предложения я не проверяла.</p>
-      </div>
-    </div>
-  </article>
 </section>
 
 <section id="soon">
+  <div class="note warn rise"><b>INMO Air 3 и Vuzix Blade 2</b>Производители их больше не продают — купить можно только у частных продавцов, например на eBay: <a href="https://www.ebay.com/sch/i.html?_nkw=inmo+air3" target="_blank" rel="noopener">INMO Air 3</a>, <a href="https://www.ebay.com/sch/i.html?_nkw=vuzix+blade+2" target="_blank" rel="noopener">Vuzix Blade 2</a>.</div>
   <div class="note wait rise"><b>Ещё не вышли</b>Очки Google и Samsung на Android XR с экраном в линзе Google обещает в 2027 году. Точной даты и цены нет.</div>
 </section>
 
 <footer>
   Цены и наличие проверены 30 декабря 2026 года. Реалы пересчитаны по курсу ЦБ Бразилии (PTAX, продажа) на 29.12.2026: $1 = R$&nbsp;5,6797. Перед заказом проверьте цену на странице магазина.<br>
-  Фото — с официальных сайтов INMO, Meta, RayNeo, Even Realities и Rokid; фото INMO Air 3 — с oled-info.com, Vuzix Blade 2 — рекламный снимок Vuzix с сайта Wideum. Стикер: «Nobody puts Penny in a box but Penny», автор Billie Grace Ward, <a href="https://commons.wikimedia.org/wiki/File:Nobody_puts_Penny_in_a_box_but_Penny_(26040109331)_(2016;_cropped_2024).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY 2.0.
+  Фото — с официальных сайтов INMO, Meta, RayNeo, Even Realities и Rokid. Стикер: «Nobody puts Penny in a box but Penny», автор Billie Grace Ward, <a href="https://commons.wikimedia.org/wiki/File:Nobody_puts_Penny_in_a_box_but_Penny_(26040109331)_(2016;_cropped_2024).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY 2.0.
 </footer>
 </div>
 
