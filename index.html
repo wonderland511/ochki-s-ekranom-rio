@@ -203,6 +203,20 @@ section>.fineprint{margin-top:12px}
 #rio .verdict{margin-top:0}
 @media (max-width:860px){.fit-grid{grid-template-columns:1fr}}
 @media (max-width:420px){.fit-ph{flex-basis:88px;height:88px}.fit-top{gap:13px;padding:16px 16px 0}.crit{padding:14px 16px 4px}.fit-foot{padding:12px 16px 16px}}
+
+#fit .check-head{margin-bottom:12px}#fit .check-head h2{margin-bottom:0}
+.rio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:20px}
+.rio-tile{display:flex;gap:12px;align-items:center;padding:10px 12px 10px 10px;border-radius:16px;background:var(--card2);border:1px solid var(--line);text-decoration:none;color:var(--text);min-height:80px;will-change:transform}
+.rio-tile:hover{border-color:color-mix(in srgb,var(--accent) 55%,transparent)}
+.rio-tile:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.rio-ph{flex:0 0 60px;height:60px;background:#fff;border-radius:12px;overflow:hidden;padding:4px}
+.rio-ph img{width:100%;height:100%;object-fit:contain;display:block}
+.rio-t{min-width:0}
+.rio-t b{display:block;font-size:15.5px;line-height:1.3}
+.rio-t span{display:block;color:var(--muted);font-size:14px;line-height:1.35;margin-top:2px}
+@media (min-width:1001px){.fit-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.fit-ph{flex-basis:92px;height:92px}.fit-top{gap:14px}}
+@media (max-width:860px){.rio-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.rio-grid{grid-template-columns:1fr}}
 </style>
 
 </head>
@@ -217,16 +231,18 @@ section>.fineprint{margin-top:12px}
 </header>
 
 <section id="fit">
-  <h2 class="rise">Под ваши условия</h2>
+  <div class="check-head">
+    <h2 class="rise">Под ваши условия</h2>
+    <div class="sticker rise d2"><img src="img/kotik-v-korobke.jpg" alt="Милый котик выглядывает из картонной коробки" width="320" height="320"></div>
+  </div>
   <p class="fit-lead rise d1">Нужно: цветной экран, Android-приложения, без провода, динамики, долгая работа и разные ИИ на выбор — ChatGPT, Claude, Gemini и другие, а не один встроенный помощник.</p>
 
   <div class="verdict warn rise d2">
-    <p class="big">Всё сразу не умеет ни одна модель, которую можно купить новой. Главное слабое место — батарея: очки с полноценным Android работают от 30 минут до 2 часов.</p>
+    <p class="big">Всё сразу не умеет ни одна модель, которую можно купить новой. Главное слабое место — батарея: очки с полноценным Android работают 1–2 часа.</p>
     <ul>
       <li><span class="dot ok">✓</span><span><b>Если провод к блоку в кармане не мешает — XREAL Aura.</b> Единственная продающаяся модель с Google Play: ИИ-приложения ставятся из него, как на телефоне. Цветной экран, динамики, около 2 часов работы. В Рио — $2&nbsp;447.</span></li>
       <li><span class="dot wait">⏳</span><span><b>Если нужно именно без провода — ждать INMO Future.</b> Android 14, цветной экран, динамики, всё внутри очков. Международная версия пока только на предзаказе за $799, даты нет. Про Google Play и время работы INMO ещё не сообщила.</span></li>
       <li><span class="dot warn">!</span><span><b>INMO Air 3</b> подходила по всем пунктам, кроме батареи, но её сняли с производства.</span></li>
-      <li><span class="dot no">✕</span><span><b>RayNeo X3 Pro</b> без провода, но приложения на неё ставятся только с компьютера, встроен один Gemini, а батареи хватает примерно на 30 минут.</span></li>
     </ul>
   </div>
 
@@ -248,7 +264,7 @@ section>.fineprint{margin-top:12px}
       </ul>
       <div class="fit-foot">
         <div class="fit-price">$1&nbsp;099 в США · $2&nbsp;447 в Рио<small>В Рио — у BR Metaverso (R$&nbsp;13&nbsp;897), доставка бесплатная.</small></div>
-        <div class="btns"><a class="btn primary" href="#aura">Подробнее и где купить</a></div>
+        <div class="btns"><a class="btn primary" href="https://lojabrmetaverso.com.br/products/xreal-aura" target="_blank" rel="noopener">BR Metaverso — $2&nbsp;447</a><a class="btn" href="https://us.shop.xreal.com/products/xreal-aura" target="_blank" rel="noopener">XREAL — $1&nbsp;099</a></div>
       </div>
     </article>
     <article class="fit rise">
@@ -287,27 +303,9 @@ section>.fineprint{margin-top:12px}
         <div class="btns"><a class="btn" href="https://www.ebay.com/sch/i.html?_nkw=inmo+air3" target="_blank" rel="noopener">Поиск на eBay</a></div>
       </div>
     </article>
-    <article class="fit rise">
-      <div class="fit-top">
-        <div class="fit-ph"><img src="img/rayneo-1.jpg" alt="Очки RayNeo X3 Pro" width="1100" height="1100" loading="lazy"></div>
-        <div><span class="pill no">✕ Мешают приложения и батарея</span><div class="brand" style="margin-top:8px">RayNeo</div><h3 style="margin-top:2px">RayNeo X3 Pro</h3></div>
-      </div>
-      <ul class="crit">
-        <li><span class="dot ok">✓</span><span><b>Цветной экран</b> MicroLED в обеих линзах, до 6&nbsp;000&nbsp;нит — видно на солнце.</span></li>
-        <li><span class="dot warn">≈</span><span><b>Android, но без Google Play.</b> RayNeo пишет, что в пользовательской версии нельзя ставить сторонние приложения напрямую — только с компьютера через ADB. У обозревателя Gizmodo поставить нужные приложения так и не вышло.</span></li>
-        <li><span class="dot ok">✓</span><span><b>Без провода.</b> </span></li>
-        <li><span class="dot ok">✓</span><span><b>Четыре динамика</b> — звук хвалят в обзорах.</span></li>
-        <li><span class="dot no">✕</span><span><b>Время работы — около 30 минут.</b> RayNeo обещает до 5 часов, но в обзоре Android Central больше 30 минут не вышло, видео — 36 минут.</span></li>
-        <li><span class="dot no">✕</span><span><b>Разные ИИ — нет.</b> Встроен только Gemini.</span></li>
-      </ul>
-      <div class="fit-foot">
-        <div class="fit-price">$1&nbsp;299 в США<small>В Бразилию не доставляют.</small></div>
-        <div class="btns"><a class="btn" href="#rayneo">Подробнее</a></div>
-      </div>
-    </article>
   </div>
 
-  <div class="note no fit-rest rise"><b>Остальные модели на странице не подходят</b>
+  <div class="note no fit-rest rise"><b>Остальные модели не подходят</b>
     <ul>
       <li>Meta Ray-Ban Display — не Android, помощник только Meta AI.</li>
       <li>Snap Specs — своя система Snap OS, не Android.</li>
@@ -325,511 +323,34 @@ section>.fineprint{margin-top:12px}
     <ul>
       <li><span class="dot ok">✓</span><span>Пять из них есть у бразильского магазина <b>BR Metaverso</b>, доставка в Рио бесплатная (проверено в корзине). Но очки везут под заказ, и они в 1,5–2,3 раза дороже, чем в США.</span></li>
       <li><span class="dot ok">✓</span><span>Сами производители отправляют в Рио <b>INMO GO3</b> ($623 + $30 за доставку) и <b>Brilliant Labs Halo</b> ($399 + $49).</span></li>
-      <li><span class="dot no">✕</span><span><b>RayNeo X3 Pro</b> ($1&nbsp;299) и <b>Snap Specs</b> ($2&nbsp;195) в Бразилию не доставляют.</span></li>
+      <li><span class="dot no">✕</span><span><b>Snap Specs</b> ($2&nbsp;195) в Бразилию не доставляют.</span></li>
       <li><span class="dot warn">!</span><span><b>INMO Air 3</b> и <b>Vuzix Blade 2</b> сняли с производства — купить можно только у частных продавцов.</span></li>
     </ul>
+    <div class="rio-grid">
+      <a class="rio-tile" href="https://lojabrmetaverso.com.br/products/oculos-meta-ray-ban-display-neural-band" target="_blank" rel="noopener"><span class="rio-ph"><img src="img/meta-1.jpg" alt="Очки Meta Ray-Ban Display" loading="lazy"></span><span class="rio-t"><b>Meta Ray-Ban Display</b><span>$1&nbsp;826 (R$&nbsp;10&nbsp;369) · BR Metaverso</span></span></a>
+      <a class="rio-tile" href="https://lojabrmetaverso.com.br/products/xreal-aura" target="_blank" rel="noopener"><span class="rio-ph"><img src="img/aura-1.jpg" alt="Очки XREAL Aura" loading="lazy"></span><span class="rio-t"><b>XREAL Aura</b><span>$2&nbsp;447 (R$&nbsp;13&nbsp;897) · BR Metaverso</span></span></a>
+      <a class="rio-tile" href="https://lojabrmetaverso.com.br/products/rokid-glasses" target="_blank" rel="noopener"><span class="rio-ph"><img src="img/rokid-1.jpg" alt="Очки Rokid Glasses" loading="lazy"></span><span class="rio-t"><b>Rokid Glasses</b><span>$1&nbsp;091 (R$&nbsp;6&nbsp;197) · BR Metaverso</span></span></a>
+      <a class="rio-tile" href="https://www.inmo.com/products/inmo-go3" target="_blank" rel="noopener"><span class="rio-ph"><img src="img/go3-1.jpg" alt="Очки INMO GO3" loading="lazy"></span><span class="rio-t"><b>INMO GO3</b><span>$623 + $30 доставка · INMO</span></span></a>
+      <a class="rio-tile" href="https://lojabrmetaverso.com.br/products/smart-glasses-even-g2-even-realities" target="_blank" rel="noopener"><span class="rio-ph"><img src="img/even-1.jpg" alt="Очки Even G2" loading="lazy"></span><span class="rio-t"><b>Even G2</b><span>$1&nbsp;811 (R$&nbsp;10&nbsp;287), с кольцом R1 · BR Metaverso</span></span></a>
+      <a class="rio-tile" href="https://brilliant.xyz/products/halo" target="_blank" rel="noopener"><span class="rio-ph"><img src="img/halo-1.jpg" alt="Очки Brilliant Labs Halo" loading="lazy"></span><span class="rio-t"><b>Brilliant Labs Halo</b><span>$399 + $49 доставка · Brilliant Labs</span></span></a>
+    </div>
   </div>
-</section>
-
-<section id="pick">
-  <div class="check-head">
-    <h2 class="rise">Что выбрать под задачу</h2>
-    <div class="sticker rise d2"><img src="img/kotik-v-korobke.jpg" alt="Милый котик выглядывает из картонной коробки" width="320" height="320"></div>
-  </div>
-  <div class="chooser">
-    <a class="choice rise" href="#meta"><b>Цветной экран, камера, звонки и сообщения</b><span>Видеозвонки, ответы в WhatsApp, фото с видоискателем, управление жестами.</span><em>Meta Ray-Ban Display →</em></a>
-    <a class="choice rise d1" href="#aura"><b>Почти компьютер: Android XR и Google Play</b><span>Приложения, Gemini и огромный экран перед обоими глазами. Работают от блока на проводе.</span><em>XREAL Aura →</em></a>
-    <a class="choice rise d2" href="#specs"><b>Настоящая дополненная реальность</b><span>Цветная картинка встраивается в мир вокруг, поле зрения 51°. Дорого, отправка в 2027.</span><em>Snap Specs →</em></a>
-    <a class="choice rise" href="#rayneo"><b>Цветная картинка в обоих глазах без провода</b><span>Gemini, перевод, навигация и AR-приложения поверх реального мира.</span><em>RayNeo X3 Pro →</em></a>
-    <a class="choice rise d1" href="#rokid"><b>Помощник с камерой: перевод и суфлёр</b><span>Зелёный текст перед глазами, ChatGPT и Gemini, камера 12&nbsp;Мп.</span><em>Rokid Glasses →</em></a>
-    <a class="choice rise d2" href="#halo"><b>Недорого и легко: ИИ с памятью</b><span>$399, 40&nbsp;г, до 14 часов. Производитель сам отправляет в Рио.</span><em>Brilliant Labs Halo →</em></a>
-    <a class="choice rise" href="#inmo-go3"><b>Переводчик и суфлёр от производителя</b><span>Зелёный экран, камера 8&nbsp;Мп, две сменные батареи. Доставка в Рио $30.</span><em>INMO GO3 →</em></a>
-    <a class="choice rise d1" href="#even"><b>Без камеры, лёгкие, на два дня</b><span>Выглядят как обычные очки, 36&nbsp;г. Перевод, суфлёр, конспект разговора.</span><em>Even G2 →</em></a>
-  </div>
-</section>
-
-<section id="table">
-  <h2 class="rise">Всё в одной таблице</h2>
-  <div class="table-wrap rise d1">
-    <table>
-      <thead><tr><th>Модель</th><th>Экран</th><th>Камера</th><th>Цена в США</th><th>В Бразилии</th></tr></thead>
-      <tbody>
-        <tr><td><a href="#meta">Meta Ray-Ban Display</a></td><td data-l="Экран">Цветной, в правой линзе</td><td data-l="Камера">12&nbsp;Мп</td><td data-l="Цена в США">$799</td><td data-l="В Бразилии"><span class="pill ok">✓ $1&nbsp;826 (R$&nbsp;10&nbsp;369)</span></td></tr>
-        <tr><td><a href="#aura">XREAL Aura</a></td><td data-l="Экран">Цветной, обе линзы, 70°</td><td data-l="Камера">Есть</td><td data-l="Цена в США">$1&nbsp;099 до конца года</td><td data-l="В Бразилии"><span class="pill ok">✓ $2&nbsp;447 (R$&nbsp;13&nbsp;897)</span></td></tr>
-        <tr><td><a href="#specs">Snap Specs</a></td><td data-l="Экран">Цветной, обе линзы, 51°</td><td data-l="Камера">Есть</td><td data-l="Цена в США">$2&nbsp;195</td><td data-l="В Бразилии"><span class="pill no">✕ Нет</span></td></tr>
-        <tr><td><a href="#rayneo">RayNeo X3 Pro</a></td><td data-l="Экран">Цветной, обе линзы</td><td data-l="Камера">12&nbsp;Мп</td><td data-l="Цена в США">$1&nbsp;299</td><td data-l="В Бразилии"><span class="pill no">✕ Нет</span></td></tr>
-        <tr><td><a href="#rokid">Rokid Glasses</a></td><td data-l="Экран">Зелёный, обе линзы</td><td data-l="Камера">12&nbsp;Мп</td><td data-l="Цена в США">$599,99</td><td data-l="В Бразилии"><span class="pill ok">✓ $1&nbsp;091 (R$&nbsp;6&nbsp;197)</span></td></tr>
-        <tr class="hl"><td><a href="#halo">Brilliant Labs Halo</a></td><td data-l="Экран">Цветной</td><td data-l="Камера">Только датчик для ИИ</td><td data-l="Цена в США">$399</td><td data-l="В Бразилии"><span class="pill ok">✓ $399 + $49 от производителя</span></td></tr>
-        <tr class="hl"><td><a href="#inmo-go3">INMO GO3</a></td><td data-l="Экран">Зелёный, обе линзы</td><td data-l="Камера">8&nbsp;Мп</td><td data-l="Цена в США">$623</td><td data-l="В Бразилии"><span class="pill ok">✓ $623 + $30 от INMO</span></td></tr>
-        <tr><td><a href="#even">Even G2</a></td><td data-l="Экран">Зелёный</td><td data-l="Камера">Нет</td><td data-l="Цена в США">$599</td><td data-l="В Бразилии"><span class="pill ok">✓ $1&nbsp;811 (R$&nbsp;10&nbsp;287)</span></td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p class="fineprint rise d2">Цены в Бразилии — у магазина BR Metaverso, кроме INMO GO3 и Halo. Пересчёт по курсу ЦБ Бразилии (PTAX) на 29.12.2026: $1 = R$&nbsp;5,6797.</p>
-</section>
-
-<section id="devices">
-  <h2 class="rise">Каждая модель подробно</h2>
-
-  <!-- Meta -->
-  <article class="product rise" id="meta" data-gallery="meta">
-    <div class="gallery">
-      <button class="shot" type="button" data-i="0" aria-label="Увеличить фото"><img src="img/meta-1.jpg" alt="Очки Meta Ray-Ban Display, чёрная оправа" width="742" height="560" loading="lazy"></button>
-      <div class="thumbs">
-        <button class="thumb" type="button" data-i="0" aria-label="Meta Ray-Ban Display"><img src="img/meta-1.jpg" alt="" loading="lazy"></button>
-        <button class="thumb" type="button" data-i="1" aria-label="Очки и браслет Meta Neural Band"><img src="img/meta-2.jpg" alt="" loading="lazy"></button>
-        <button class="thumb cover" type="button" data-i="2" aria-label="Очки и браслет на человеке"><img src="img/meta-3.jpg" alt="" loading="lazy"></button>
-      </div>
-    </div>
-    <div class="info">
-      <div><span class="pill ok">✓ Есть в Бразилии у импортёра</span></div>
-      <div>
-        <div class="brand">Meta × Ray-Ban</div>
-        <h3>Meta Ray-Ban Display — цветной экран и браслет для жестов</h3>
-        <p class="sub">Очки Ray-Ban с цветным экраном в правой линзе. В комплекте браслет Meta Neural Band: он считывает движения пальцев, и очками управляют жестами.</p>
-      </div>
-      <div class="price">$799<small>Цена в США, браслет в комплекте · с диоптриями +$200 · оправа Black или Sand</small></div>
-    </div>
-    <div class="wide">
-      <div class="cando">
-        <div class="yes"><h4>Умеют</h4><ul>
-          <li>Показывают сообщения из WhatsApp, Messenger, Instagram и SMS, на них можно ответить.</li>
-          <li>Видеозвонки в WhatsApp, Messenger и Instagram: вы видите собеседника на экране, а он видит то, что видите вы.</li>
-          <li>Камера 12&nbsp;Мп с видоискателем на экране и зумом ×3, видео 1080p.</li>
-          <li>Субтитры к разговору и перевод.</li>
-          <li>Ассистент Meta AI отвечает текстом и картинкой на экране, ищет места рядом и прокладывает маршрут.</li>
-          <li>Показывают, какая музыка играет, и переключают треки.</li>
-          <li>Управление жестами: щипок пальцами, свайп большим пальцем.</li>
-        </ul></div>
-        <div class="no"><h4>Не умеют и минусы</h4><ul>
-          <li>Экран только в правой линзе, а не перед обоими глазами.</li>
-          <li>Надписи и меню переводят только на английский, испанский, французский или итальянский. Португальского и русского в этом списке нет.</li>
-          <li>Без подзарядки работают до 6 часов, с кейсом — до 30 часов.</li>
-          <li>Линзы с диоптриями — только в пределах от −4 до +4.</li>
-          <li>Официально Meta в Бразилии их не продаёт, купить можно только у импортёров.</li>
-        </ul></div>
-      </div>
-      <div class="buy">
-        <h4>Купить в Бразилии, с доставкой в Рио</h4>
-        <div class="btns">
-          <a class="btn primary" href="https://lojabrmetaverso.com.br/products/oculos-meta-ray-ban-display-neural-band" target="_blank" rel="noopener">BR Metaverso, чёрные — $1&nbsp;826 <small>(R$&nbsp;10&nbsp;369)</small></a>
-          <a class="btn" href="https://lojabrmetaverso.com.br/products/oculos-meta-ray-ban-display-neural-band-sand" target="_blank" rel="noopener">BR Metaverso, Sand — $1&nbsp;826</a>
-          <a class="btn" href="https://www.worldwidebrasil.com.br/oculos-meta-ray-ban-display-com-meta-neural-band-lacrado" target="_blank" rel="noopener">Worldwide Brasil — $2&nbsp;870 <small>(R$&nbsp;16&nbsp;300)</small></a>
-        </div>
-        <div class="note ok"><b>Как привозят</b>BR Metaverso продаёт очки под заказ: до склада магазина около 15 дней. Потом доставка в Рио — бесплатно за 5–15 рабочих дней или за R$&nbsp;31,27 (≈&nbsp;$5,51) за 3–9 дней. У Worldwide Brasil при оплате через Pix цена $2&nbsp;439 (R$&nbsp;13&nbsp;855), срок — 20 рабочих дней.</div>
-        <h4>Купить в США</h4>
-        <div class="btns">
-          <a class="btn" href="https://www.meta.com/ai-glasses/meta-ray-ban-display-glasses-and-neural-band/" target="_blank" rel="noopener">Meta — $799</a>
-          <a class="btn" href="https://www.bestbuy.com/site/meta-ray-ban-display/meta-ray-ban-display-smart-glasses/pcmcat1760127722712.c?id=pcmcat1760127722712" target="_blank" rel="noopener">Best Buy — $799</a>
-          <a class="btn" href="https://www.verizon.com/products/meta-ray-ban-display-glasses-and-meta-neural-band/" target="_blank" rel="noopener">Verizon — $799</a>
-          <a class="btn" href="https://www.ebay.com/sch/i.html?_nkw=meta+ray-ban+display+neural+band" target="_blank" rel="noopener">Поиск на eBay</a>
-        </div>
-        <p class="fineprint">На Amazon.com этих очков нет: поиск выдаёт только книги-инструкции. Предложения на eBay я не проверяла.</p>
-      </div>
-    </div>
-  </article>
-
-  <!-- XREAL Aura -->
-  <article class="product rise" id="aura" data-gallery="aura">
-    <div class="gallery">
-      <button class="shot" type="button" data-i="0" aria-label="Увеличить фото"><img src="img/aura-1.jpg" alt="Очки XREAL Aura" width="1100" height="1100" loading="lazy"></button>
-      <div class="thumbs">
-        <button class="thumb" type="button" data-i="0" aria-label="XREAL Aura"><img src="img/aura-1.jpg" alt="" loading="lazy"></button>
-        <button class="thumb" type="button" data-i="1" aria-label="XREAL Aura с вычислительным блоком"><img src="img/aura-2.jpg" alt="" loading="lazy"></button>
-        <button class="thumb" type="button" data-i="2" aria-label="Камеры и датчики XREAL Aura"><img src="img/aura-3.jpg" alt="" loading="lazy"></button>
-      </div>
-    </div>
-    <div class="info">
-      <div><span class="pill ok">✓ Есть в Бразилии у импортёра</span></div>
-      <div>
-        <div class="brand">XREAL × Google</div>
-        <h3>XREAL Aura — Android XR и приложения Google Play в очках</h3>
-        <p class="sub">Прозрачные очки с большим цветным экраном перед обоими глазами. Внутри Android XR от Google: работают как компьютер, но от отдельного блока на проводе.</p>
-      </div>
-      <div class="price">$1&nbsp;099<small>Цена до конца 2026 года, обычная — $1&nbsp;279 · версия 16/512&nbsp;ГБ — $1&nbsp;299 (обычно $1&nbsp;499)</small></div>
-    </div>
-    <div class="wide">
-      <div class="cando">
-        <div class="yes"><h4>Умеют</h4><ul>
-          <li>Android XR: миллионы приложений из Google Play и сотни приложений, сделанных специально для XR.</li>
-          <li>Gemini отвечает на вопросы о том, что вы видите, и управляет системой голосом.</li>
-          <li>Огромный виртуальный экран для фильмов: YouTube, Google TV и другие сервисы, видео 360°.</li>
-          <li>Экран Sony Micro-OLED 1920&nbsp;×&nbsp;1200 на каждый глаз, поле зрения 70°, до 120&nbsp;Гц.</li>
-          <li>Управление жестами рук, голосом и тачпадом на блоке. Подключаются Bluetooth-клавиатура, мышь и геймпад.</li>
-          <li>Google Карты в 3D: Street View и Immersive View — можно «побывать» в месте заранее.</li>
-          <li>Пять ступеней затемнения линз, можно заказать линзы с диоптриями.</li>
-        </ul></div>
-        <div class="no"><h4>Не умеют и минусы</h4><ul>
-          <li>Без провода не работают: очки (95&nbsp;г) подключаются к вычислительному блоку (265&nbsp;г) с вентилятором.</li>
-          <li>Скидка $180–200 действует только до конца года.</li>
-          <li>В Бразилии — только у импортёра, примерно вдвое дороже, чем в США.</li>
-        </ul></div>
-      </div>
-      <div class="buy">
-        <h4>Купить в Бразилии, с доставкой в Рио</h4>
-        <div class="btns">
-          <a class="btn primary" href="https://lojabrmetaverso.com.br/products/xreal-aura" target="_blank" rel="noopener">BR Metaverso — $2&nbsp;447 <small>(R$&nbsp;13&nbsp;897)</small></a>
-        </div>
-        <p class="fineprint">Версия 16/512&nbsp;ГБ — $2&nbsp;639 (R$&nbsp;14&nbsp;987). Под заказ: до склада магазина около 15 дней, потом бесплатная доставка в Рио за 5–15 рабочих дней.</p>
-        <h4>Купить в США</h4>
-        <div class="btns">
-          <a class="btn" href="https://us.shop.xreal.com/products/xreal-aura" target="_blank" rel="noopener">XREAL — $1&nbsp;099</a>
-          <a class="btn" href="https://www.bestbuy.com/site/searchpage.jsp?st=xreal+aura" target="_blank" rel="noopener">Best Buy — $1&nbsp;099,99</a>
-        </div>
-      </div>
-    </div>
-  </article>
-
-  <!-- Snap Specs -->
-  <article class="product rise" id="specs" data-gallery="specs">
-    <div class="gallery">
-      <button class="shot" type="button" data-i="0" aria-label="Увеличить фото"><img src="img/specs-1.jpg" alt="AR-очки Snap Specs" width="880" height="1100" loading="lazy"></button>
-      <div class="thumbs">
-        <button class="thumb" type="button" data-i="0" aria-label="Snap Specs"><img src="img/specs-1.jpg" alt="" loading="lazy"></button>
-        <button class="thumb" type="button" data-i="1" aria-label="Snap Specs с затемнёнными линзами"><img src="img/specs-2.jpg" alt="" loading="lazy"></button>
-        <button class="thumb" type="button" data-i="2" aria-label="Snap Specs в кейсе"><img src="img/specs-3.jpg" alt="" loading="lazy"></button>
-      </div>
-    </div>
-    <div class="info">
-      <div><span class="pill no">✕ Только США, Великобритания и Франция</span></div>
-      <div>
-        <div class="brand">Snap</div>
-        <h3>Snap Specs — настоящая дополненная реальность</h3>
-        <p class="sub">Прозрачные AR-очки с широким полем зрения: цветная картинка встраивается в мир вокруг. Работают на своих приложениях — «линзах».</p>
-      </div>
-      <div class="price">$2&nbsp;195<small>Предзаказ · новые заказы отправят в начале 2027 года</small></div>
-    </div>
-    <div class="wide">
-      <div class="cando">
-        <div class="yes"><h4>Умеют</h4><ul>
-          <li>Цветная картинка перед обоими глазами, поле зрения 51° — как экран 115 дюймов в трёх метрах.</li>
-          <li>Приложения-«линзы»: кино и спорт на большом виртуальном экране, подсказки по маршруту, цифровая доска для рисования, игры (NBA, «Гарри Поттер» от HBO).</li>
-          <li>Линзы сами темнеют на солнце.</li>
-          <li>По кабелю USB-C работают как огромный экран для компьютера, телефона или приставки.</li>
-          <li>Динамики и микрофоны в дужках, камера со световым индикатором записи.</li>
-          <li>Помощник SPECS Intelligence: черновики ответов, дела, связь с iPhone и Mac.</li>
-          <li>Вставки с диоптриями от −8 до +2.</li>
-        </ul></div>
-        <div class="no"><h4>Не умеют и минусы</h4><ul>
-          <li>Тяжёлые: 134–138&nbsp;г.</li>
-          <li>Самые дорогие в подборке — $2&nbsp;195.</li>
-          <li>Продаются только в США, Великобритании и Франции, новые заказы отправят в начале 2027 года.</li>
-          <li>В Бразилии нет: у BR Metaverso страница есть, но товар недоступен.</li>
-        </ul></div>
-      </div>
-      <div class="buy">
-        <h4>Купить в Бразилии</h4>
-        <p class="fineprint">Нет в наличии.</p>
-        <h4>Купить в США</h4>
-        <div class="btns">
-          <a class="btn primary" href="https://www.specs.com/smart-glasses/specs-27" target="_blank" rel="noopener">Snap — $2&nbsp;195, предзаказ</a>
-        </div>
-      </div>
-    </div>
-  </article>
-
-  <!-- RayNeo -->
-  <article class="product rise" id="rayneo" data-gallery="rayneo">
-    <div class="gallery">
-      <button class="shot" type="button" data-i="0" aria-label="Увеличить фото"><img src="img/rayneo-1.jpg" alt="Очки RayNeo X3 Pro" width="1100" height="1100" loading="lazy"></button>
-      <div class="thumbs">
-        <button class="thumb" type="button" data-i="0" aria-label="RayNeo X3 Pro"><img src="img/rayneo-1.jpg" alt="" loading="lazy"></button>
-      </div>
-    </div>
-    <div class="info">
-      <div><span class="pill no">✕ Только в США</span></div>
-      <div>
-        <div class="brand">RayNeo</div>
-        <h3>RayNeo X3 Pro — цветная картинка в обоих глазах</h3>
-        <p class="sub">Самый продвинутый экран из доступных сейчас: цветной MicroLED перед обоими глазами. Внутри Google Gemini и свои AR-приложения.</p>
-      </div>
-      <div class="price">$1&nbsp;299</div>
-    </div>
-    <div class="wide">
-      <div class="cando">
-        <div class="yes"><h4>Умеют</h4><ul>
-          <li>Цветной экран в обеих линзах, яркость до 6&nbsp;000 нит — видно даже на солнце.</li>
-          <li>Google Gemini: отвечает на вопросы и подсказывает, что вы видите.</li>
-          <li>Перевод на 14 языков субтитрами.</li>
-          <li>Навигация перед глазами, заметки, дела и расписание.</li>
-          <li>Камера 12&nbsp;Мп.</li>
-          <li>Управление касанием дужки, есть поддержка Apple Watch.</li>
-        </ul></div>
-        <div class="no"><h4>Не умеют и минусы</h4><ul>
-          <li>Батарея — главный минус. Обзор Notebookcheck так и назвал её главным недостатком.</li>
-          <li>Вес 76&nbsp;г.</li>
-          <li>RayNeo не доставляет в Бразилию, бразильских продавцов я не нашла.</li>
-        </ul></div>
-      </div>
-      <div class="buy">
-        <h4>Купить в Бразилии</h4>
-        <p class="fineprint">Нет продавцов.</p>
-        <h4>Купить в США</h4>
-        <div class="btns">
-          <a class="btn primary" href="https://www.rayneo.com/products/x3-pro-ai-display-glasses" target="_blank" rel="noopener">RayNeo — $1&nbsp;299</a>
-          <a class="btn" href="https://www.bhphotovideo.com/c/product/1951626-REG/rayneo_rayneo_x3_pro_x3_pro_ar_glasses.html" target="_blank" rel="noopener">B&amp;H — $1&nbsp;299, в наличии</a>
-          <a class="btn" href="https://www.ebay.com/sch/i.html?_nkw=rayneo+x3+pro" target="_blank" rel="noopener">Поиск на eBay</a>
-        </div>
-        <p class="fineprint">В B&amp;H есть и б/у — $921,95. На Amazon.com этой модели нет.</p>
-      </div>
-    </div>
-  </article>
-
-  <!-- Rokid -->
-  <article class="product rise" id="rokid" data-gallery="rokid">
-    <div class="gallery">
-      <button class="shot" type="button" data-i="0" aria-label="Увеличить фото"><img src="img/rokid-1.jpg" alt="Очки Rokid Glasses с экраном" width="1100" height="825" loading="lazy"></button>
-      <div class="thumbs">
-        <button class="thumb" type="button" data-i="0" aria-label="Rokid Glasses"><img src="img/rokid-1.jpg" alt="" loading="lazy"></button>
-        <button class="thumb cover" type="button" data-i="1" aria-label="Rokid Glasses на человеке"><img src="img/rokid-2.jpg" alt="" loading="lazy"></button>
-      </div>
-    </div>
-    <div class="info">
-      <div><span class="pill ok">✓ Есть в Бразилии у импортёра</span></div>
-      <div>
-        <div class="brand">Rokid</div>
-        <h3>Rokid Glasses — зелёный экран в обеих линзах и камера</h3>
-        <p class="sub">Лёгкие очки-помощник: подсказки, перевод, суфлёр и маршрут зелёным текстом перед глазами.</p>
-      </div>
-      <div class="price">$599,99<small>В B&amp;H сейчас скидка $100, обычная цена $699</small></div>
-    </div>
-    <div class="wide">
-      <div class="cando">
-        <div class="yes"><h4>Умеют</h4><ul>
-          <li>Экран Micro-LED в обеих линзах, 1&nbsp;500 нит.</li>
-          <li>Помощник «Hi Rokid» с ChatGPT и Gemini: отвечает на вопросы и распознаёт то, что вы видите.</li>
-          <li>Субтитры с переводом разговора, вывесок и надписей.</li>
-          <li>Суфлёр, который листает текст в такт вашей речи.</li>
-          <li>Записывает встречу в текст и делает краткие итоги.</li>
-          <li>Камера 12&nbsp;Мп, фото и видео от первого лица.</li>
-          <li>Вес 49&nbsp;г, можно заказать с диоптриями.</li>
-        </ul></div>
-        <div class="no"><h4>Не умеют и минусы</h4><ul>
-          <li>Экран одноцветный — только зелёный текст и значки.</li>
-          <li>На официальном сайте Rokid распроданы.</li>
-          <li>В Бразилии — только у импортёра, почти вдвое дороже, чем в США.</li>
-        </ul></div>
-      </div>
-      <div class="buy">
-        <h4>Купить в Бразилии, с доставкой в Рио</h4>
-        <div class="btns">
-          <a class="btn primary" href="https://lojabrmetaverso.com.br/products/rokid-glasses" target="_blank" rel="noopener">BR Metaverso — $1&nbsp;091 <small>(R$&nbsp;6&nbsp;197)</small></a>
-        </div>
-        <p class="fineprint">Под заказ: до склада магазина около 15 дней, потом бесплатная доставка в Рио за 5–15 рабочих дней.</p>
-        <h4>Купить в США</h4>
-        <div class="btns">
-          <a class="btn" href="https://www.bhphotovideo.com/c/product/1993961-REG/rokid_rv101_ai_glasses_with_display.html" target="_blank" rel="noopener">B&amp;H — $599,99, в наличии</a>
-          <a class="btn" href="https://global.rokid.com/products/rokid-glasses" target="_blank" rel="noopener">Rokid — распроданы</a>
-          <a class="btn" href="https://www.ebay.com/sch/i.html?_nkw=rokid+glasses+display" target="_blank" rel="noopener">Поиск на eBay</a>
-        </div>
-      </div>
-    </div>
-  </article>
-
-  <!-- Halo -->
-  <article class="product best rise" id="halo" data-gallery="halo">
-    <div class="gallery">
-      <button class="shot" type="button" data-i="0" aria-label="Увеличить фото"><img src="img/halo-1.jpg" alt="Очки Brilliant Labs Halo" width="1100" height="1100" loading="lazy"></button>
-      <div class="thumbs">
-        <button class="thumb" type="button" data-i="0" aria-label="Brilliant Labs Halo"><img src="img/halo-1.jpg" alt="" loading="lazy"></button>
-        <button class="thumb" type="button" data-i="1" aria-label="Halo спереди"><img src="img/halo-2.jpg" alt="" loading="lazy"></button>
-        <button class="thumb cover" type="button" data-i="2" aria-label="Halo на человеке"><img src="img/halo-3.jpg" alt="" loading="lazy"></button>
-      </div>
-    </div>
-    <div class="info">
-      <div><span class="pill ok">✓ Производитель сам отправляет в Рио</span></div>
-      <div>
-        <div class="brand">Brilliant Labs</div>
-        <h3>Halo — лёгкие ИИ-очки с цветным экраном</h3>
-        <p class="sub">ИИ-помощник Noa помнит ваши разговоры и отвечает на экране. Код открыт: можно делать свои мини-приложения.</p>
-      </div>
-      <div class="price">$399<small>Доставка в Рио — $49</small></div>
-    </div>
-    <div class="wide">
-      <div class="cando">
-        <div class="yes"><h4>Умеют</h4><ul>
-          <li>Цветной экран, диоптрии экрана настраиваются от −6 до +2.</li>
-          <li>ИИ-помощник Noa отвечает о том, что вы видите и слышите, переводит на многие языки.</li>
-          <li>Запоминает имена, разговоры и детали — «помнит всё, ничего не записывая».</li>
-          <li>Мини-приложения: описываете словами, что нужно, и Halo собирает приложение за секунды. Есть магазин приложений.</li>
-          <li>Вес около 40&nbsp;г, до 14 часов работы.</li>
-          <li>Звук через костную проводимость — уши остаются открытыми.</li>
-        </ul></div>
-        <div class="no"><h4>Не умеют и минусы</h4><ul>
-          <li>Не снимают фото и видео: оптический датчик работает только для ИИ.</li>
-          <li>ИИ-функции бесплатные, но с дневным лимитом.</li>
-          <li>Подходят не всем: расстояние между зрачками должно быть 58–72&nbsp;мм.</li>
-          <li>Налоги магазин при покупке не берёт — их могут начислить при ввозе.</li>
-        </ul></div>
-      </div>
-      <div class="buy">
-        <h4>Купить в Бразилии, с доставкой в Рио</h4>
-        <div class="btns">
-          <a class="btn primary" href="https://brilliant.xyz/products/halo" target="_blank" rel="noopener">Brilliant Labs — $399 + $49 доставка</a>
-        </div>
-        <p class="fineprint">Проверено в корзине с адресом в Рио: товар в наличии, доставка Standard — $49.</p>
-      </div>
-    </div>
-  </article>
-
-  <!-- INMO GO3 -->
-  <article class="product best rise" id="inmo-go3" data-gallery="go3">
-    <div class="gallery">
-      <button class="shot" type="button" data-i="0" aria-label="Увеличить фото"><img src="img/go3-1.jpg" alt="Умные очки INMO GO3" width="1100" height="1100" loading="lazy"></button>
-      <div class="thumbs">
-        <button class="thumb" type="button" data-i="0" aria-label="INMO GO3"><img src="img/go3-1.jpg" alt="" loading="lazy"></button>
-        <button class="thumb" type="button" data-i="1" aria-label="Зелёный текст на линзах INMO GO3"><img src="img/go3-2.jpg" alt="" loading="lazy"></button>
-        <button class="thumb" type="button" data-i="2" aria-label="INMO GO3 сбоку"><img src="img/go3-3.jpg" alt="" loading="lazy"></button>
-      </div>
-    </div>
-    <div class="info">
-      <div><span class="pill ok">✓ Производитель сам отправляет в Рио</span></div>
-      <div>
-        <div class="brand">INMO</div>
-        <h3>INMO GO3 — зелёный экран в обеих линзах</h3>
-        <p class="sub">Официальный магазин INMO сам отправляет их в Рио, без посредников.</p>
-      </div>
-      <div class="price">$623<small>Обычная цена $699 · доставка в Рио $30</small></div>
-    </div>
-    <div class="wide">
-      <div class="cando">
-        <div class="yes"><h4>Умеют</h4><ul>
-          <li>Переводят разговор текстом перед глазами: по данным INMO, 127 языков онлайн и 9 офлайн.</li>
-          <li>Переводят по фото меню, вывески и документы.</li>
-          <li>Суфлёр, текст которого не видят окружающие.</li>
-          <li>Навигация HERE Maps — стрелки перед глазами.</li>
-          <li>Помощник «Hey inmoo» на ChatGPT и Gemini, конспект встречи и список дел.</li>
-          <li>Камера 8&nbsp;Мп.</li>
-          <li>Две сменные батареи, меняются за 5 секунд. До 8 часов работы.</li>
-          <li>Вес 58&nbsp;г.</li>
-        </ul></div>
-        <div class="no"><h4>Не умеют и минусы</h4><ul>
-          <li>Экран одноцветный — только зелёный текст и значки.</li>
-          <li>Работают на простой системе RTOS (так указано в карточке INMO на Amazon), а не на Android: приложения из Google Play на них не поставить.</li>
-        </ul></div>
-      </div>
-      <div class="buy">
-        <h4>Купить в Бразилии, с доставкой в Рио</h4>
-        <div class="btns">
-          <a class="btn primary" href="https://www.inmo.com/products/inmo-go3" target="_blank" rel="noopener">INMO — $623 + $30 доставка</a>
-          <a class="btn" href="https://lojabrmetaverso.com.br/products/inmo-go3-ai-glasses" target="_blank" rel="noopener">BR Metaverso — $1&nbsp;089 <small>(R$&nbsp;6&nbsp;187)</small></a>
-        </div>
-        <div class="note ok"><b>Проверено в корзине с адресом в Рио</b>У INMO товар в наличии, доставка $30, срок 15–25 дней. Тариф называется <q>Need to pay tax</q>. В BR Metaverso — под заказ, около 15 дней до склада, потом бесплатная доставка.</div>
-        <h4>Купить в США</h4>
-        <div class="btns">
-          <a class="btn" href="https://www.amazon.com/dp/B0H14TYLL3" target="_blank" rel="noopener">Amazon — $623, продавец INMO US</a>
-        </div>
-      </div>
-    </div>
-  </article>
-
-  <!-- Even -->
-  <article class="product rise" id="even" data-gallery="even">
-    <div class="gallery">
-      <button class="shot" type="button" data-i="0" aria-label="Увеличить фото"><img src="img/even-1.jpg" alt="Очки Even Realities G2, серые" width="1100" height="383" loading="lazy"></button>
-      <div class="thumbs">
-        <button class="thumb" type="button" data-i="0" aria-label="Even G2, серые"><img src="img/even-1.jpg" alt="" loading="lazy"></button>
-        <button class="thumb" type="button" data-i="1" aria-label="Even G2, зелёные"><img src="img/even-2.jpg" alt="" loading="lazy"></button>
-      </div>
-    </div>
-    <div class="info">
-      <div><span class="pill ok">✓ Есть в Бразилии у импортёра</span></div>
-      <div>
-        <div class="brand">Even Realities</div>
-        <h3>Even G2 — без камеры, на вид как обычные очки</h3>
-        <p class="sub">Зелёный экран для текста: перевод, суфлёр, конспект разговора, уведомления. Камеры нет совсем.</p>
-      </div>
-      <div class="price">$599<small>Линзы с диоптриями — от $159 · кольцо Even R1 — $249</small></div>
-    </div>
-    <div class="wide">
-      <div class="cando">
-        <div class="yes"><h4>Умеют</h4><ul>
-          <li>Переводят разговор на 35 языков, текст видно перед глазами.</li>
-          <li>Записывают разговор в текст и делают краткие итоги в приложении (функция Conversate).</li>
-          <li>Суфлёр, который управляется голосом.</li>
-          <li>Уведомления, календарь, напоминания, навигация по шагам.</li>
-          <li>Помощник Even AI по фразе «Hey, Even».</li>
-          <li>Вес 36&nbsp;г. Работают до двух дней, кейс заряжает их ещё 7 раз.</li>
-          <li>Работают с iPhone и Android.</li>
-        </ul></div>
-        <div class="no"><h4>Не умеют и минусы</h4><ul>
-          <li>Камеры нет: ни фото, ни видео, ни видеозвонков.</li>
-          <li>Экран одноцветный, зелёный.</li>
-          <li>Even Realities не доставляет в Бразилию. Купить можно только у импортёра, и только в комплекте с кольцом R1.</li>
-        </ul></div>
-      </div>
-      <div class="buy">
-        <h4>Купить в Бразилии, с доставкой в Рио</h4>
-        <div class="btns">
-          <a class="btn primary" href="https://lojabrmetaverso.com.br/products/smart-glasses-even-g2-even-realities" target="_blank" rel="noopener">BR Metaverso — $1&nbsp;811 <small>(R$&nbsp;10&nbsp;287), с кольцом R1</small></a>
-        </div>
-        <p class="fineprint">Под заказ: до склада магазина около 20 дней, потом бесплатная доставка в Рио за 5–15 рабочих дней.</p>
-        <h4>Купить в США</h4>
-        <div class="btns">
-          <a class="btn" href="https://www.evenrealities.com/products/g2-a" target="_blank" rel="noopener">Even Realities — $599</a>
-        </div>
-      </div>
-    </div>
-  </article>
-
-</section>
-
-<section id="soon">
-  <div class="note warn rise"><b>INMO Air 3 и Vuzix Blade 2</b>Сняли с производства — купить можно только у частных продавцов, например на eBay: <a href="https://www.ebay.com/sch/i.html?_nkw=inmo+air3" target="_blank" rel="noopener">INMO Air 3</a>, <a href="https://www.ebay.com/sch/i.html?_nkw=vuzix+blade+2" target="_blank" rel="noopener">Vuzix Blade 2</a>. INMO Air 3 в сентябре 2026 года <a href="https://www.cpsc.gov/Recalls/2026/INMO-International-Technology-Limited-Recalls-INMO-Air3-Smart-Glasses-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard" target="_blank" rel="noopener">отзывали в США</a>: левая дужка могла перегреваться, производитель исправлял это обновлением системы.</div>
-  <div class="note wait rise"><b>Ещё не вышли</b>Очки Google и Samsung на Android XR с экраном в линзе Google обещает в 2027 году. Точной даты и цены нет.</div>
 </section>
 
 <footer>
   Цены и наличие проверены 30–31 декабря 2026 года. Реалы пересчитаны по курсу ЦБ Бразилии (PTAX, продажа) на 29.12.2026: $1 = R$&nbsp;5,6797. Перед заказом проверьте цену на странице магазина.<br>
-  Фото — с официальных сайтов Meta, XREAL, Snap, RayNeo, Rokid, Brilliant Labs, INMO и Even Realities. Стикер: «Nobody puts Penny in a box but Penny», автор Billie Grace Ward, <a href="https://commons.wikimedia.org/wiki/File:Nobody_puts_Penny_in_a_box_but_Penny_(26040109331)_(2016;_cropped_2024).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY 2.0.
+  Фото — с официальных сайтов Meta, XREAL, Rokid, Brilliant Labs, INMO и Even Realities. Стикер: «Nobody puts Penny in a box but Penny», автор Billie Grace Ward, <a href="https://commons.wikimedia.org/wiki/File:Nobody_puts_Penny_in_a_box_but_Penny_(26040109331)_(2016;_cropped_2024).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY 2.0.
 </footer>
 </div>
 
 
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Просмотр фото">
-  <img id="lb-img" alt="">
-  <button class="lb-btn lb-close" type="button" id="lb-close" aria-label="Закрыть">✕</button>
-  <button class="lb-btn lb-prev" type="button" id="lb-prev" aria-label="Предыдущее фото">‹</button>
-  <button class="lb-btn lb-next" type="button" id="lb-next" aria-label="Следующее фото">›</button>
-  <div class="lb-cap" id="lb-cap"></div>
-</div>
-
-<script>
-(function(){
-  var lb=document.getElementById('lb'), im=document.getElementById('lb-img'), cap=document.getElementById('lb-cap');
-  var list=[], idx=0, lastFocus=null;
-  function show(i){ idx=(i+list.length)%list.length; im.src=list[idx].src; im.alt=list[idx].alt; cap.textContent=list[idx].alt+'  ·  '+(idx+1)+' / '+list.length;
-    var many=list.length>1; document.getElementById('lb-prev').style.display=many?'':'none'; document.getElementById('lb-next').style.display=many?'':'none'; }
-  function open(card,i){
-    list=[].map.call(card.querySelectorAll('.thumb'),function(t){var g=t.querySelector('img'); return {src:g.getAttribute('src'), alt:t.getAttribute('aria-label')};});
-    if(!list.length) return; lastFocus=document.activeElement; show(i); lb.classList.add('open'); document.body.style.overflow='hidden'; document.getElementById('lb-close').focus();
-  }
-  function close(){ lb.classList.remove('open'); document.body.style.overflow=''; if(lastFocus) lastFocus.focus(); }
-  document.querySelectorAll('.product[data-gallery]').forEach(function(card){
-    var main=card.querySelector('.shot img');
-    card.querySelectorAll('.thumb').forEach(function(t){
-      t.addEventListener('mouseenter',function(){ main.src=t.querySelector('img').getAttribute('src'); card.querySelector('.shot').setAttribute('data-i',t.getAttribute('data-i')); });
-      t.addEventListener('click',function(){ open(card,+t.getAttribute('data-i')); });
-    });
-    card.querySelector('.shot').addEventListener('click',function(){ open(card,+this.getAttribute('data-i')); });
-  });
-  document.getElementById('lb-close').onclick=close;
-  document.getElementById('lb-prev').onclick=function(){show(idx-1)};
-  document.getElementById('lb-next').onclick=function(){show(idx+1)};
-  lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
-  document.addEventListener('keydown',function(e){ if(!lb.classList.contains('open')) return;
-    if(e.key==='Escape') close(); else if(e.key==='ArrowLeft') show(idx-1); else if(e.key==='ArrowRight') show(idx+1); });
-  var x0=null; lb.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
-  lb.addEventListener('touchend',function(e){ if(x0===null) return; var dx=e.changedTouches[0].clientX-x0; if(Math.abs(dx)>50) show(idx+(dx<0?1:-1)); x0=null; });
-})();
-</script>
 <script type="module">
 (async () => {
   try {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const { animate } = await import("https://cdn.jsdelivr.net/npm/motion@11/+esm");
     const spring = { type: "spring", stiffness: 420, damping: 26 };
-    document.querySelectorAll('.btn, .choice, .thumb, .shot').forEach(el => {
+    document.querySelectorAll('.btn, .rio-tile').forEach(el => {
       const lift = el.classList.contains('choice') ? -4 : -2;
       el.addEventListener('pointerenter', () => animate(el, { y: lift }, spring));
       el.addEventListener('pointerleave', () => animate(el, { y: 0, scale: 1 }, spring));
