@@ -174,6 +174,35 @@ section>.fineprint{margin-top:12px}
 @media (max-width:560px){.check-head{flex-wrap:nowrap;align-items:center}.check-head h2{flex:1;min-width:0;margin-bottom:0}.sticker{width:84px;height:84px;margin:0 4px 0 0}.check-head{margin-bottom:18px}}
 @media (min-width:1001px){.chooser{grid-template-columns:repeat(4,1fr)}.choice b{font-size:17.5px}}
 @media (min-width:761px) and (max-width:1000px){.chooser{grid-template-columns:repeat(2,1fr)}}
+
+/* раздел «Под ваши условия» */
+.verdict.warn{background:linear-gradient(135deg,var(--warn-bg),transparent 70%),var(--card)}
+.fit-lead{margin:0 0 6px;color:var(--soft);max-width:820px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0 0;color:var(--muted);font-size:14.5px}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend .dot{width:22px;height:22px;font-size:12px;margin:0}
+.fit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
+.fit{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.fit.best{border:2px solid color-mix(in srgb,var(--ok) 55%,transparent)}
+.fit-top{display:flex;gap:16px;align-items:center;padding:18px 18px 0}
+.fit-ph{flex:0 0 112px;height:112px;background:#fff;border-radius:16px;overflow:hidden}
+.fit-ph img{width:100%;height:100%;object-fit:contain;display:block}
+.fit-ph.cover img{object-fit:cover}
+.fit-top .pill{white-space:normal;line-height:1.35;padding:5px 12px}
+.fit-top h3{font-size:21px;margin:8px 0 0}
+.crit{list-style:none;margin:0;padding:16px 18px 4px;display:grid;gap:10px}
+.crit li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;align-items:start;font-size:15.5px;color:var(--soft);line-height:1.45}
+.crit li b{color:var(--text);font-weight:650}
+.fit-foot{margin-top:auto;padding:12px 18px 18px;display:grid;gap:10px;border-top:1px solid var(--line)}
+.fit-price{font-weight:700;font-size:17px;line-height:1.4}
+.fit-price small{display:block;font-weight:500;font-size:14.5px;color:var(--muted)}
+.fit-foot .btns .btn{min-height:48px}
+.fit-rest{margin-top:16px}
+.fit-rest ul{margin:6px 0 0;padding-left:20px;display:grid;gap:5px}
+#rio{padding-top:22px}
+#rio .verdict{margin-top:0}
+@media (max-width:860px){.fit-grid{grid-template-columns:1fr}}
+@media (max-width:420px){.fit-ph{flex-basis:88px;height:88px}.fit-top{gap:13px;padding:16px 16px 0}.crit{padding:14px 16px 4px}.fit-foot{padding:12px 16px 16px}}
 </style>
 
 </head>
@@ -181,11 +210,117 @@ section>.fineprint{margin-top:12px}
 
 <div class="wrap">
 <header>
-  <div class="eyebrow rise"><i></i>Проверено 30 декабря 2026 · реалы пересчитаны в $ по курсу ЦБ Бразилии</div>
+  <div class="eyebrow rise"><i></i>Проверено 30–31 декабря 2026 · реалы и юани пересчитаны в $</div>
   <h1 class="rise d1">Умные очки с экраном: что умеют, сколько стоят и&nbsp;где купить для Рио</h1>
   <p class="lead rise d2">Все модели здесь — с экраном прямо в линзе. Они показывают сообщения, перевод, подсказки и маршрут, а не только снимают. По каждой модели: что умеет, чего не умеет, цена и где купить.</p>
 
-  <div class="verdict ok rise d3">
+</header>
+
+<section id="fit">
+  <h2 class="rise">Под ваши условия</h2>
+  <p class="fit-lead rise d1">Нужно: цветной экран, Android-приложения, без провода, динамики, долгая работа и разные ИИ на выбор — ChatGPT, Claude, Gemini и другие, а не один встроенный помощник.</p>
+
+  <div class="verdict warn rise d2">
+    <p class="big">Всё сразу не умеет ни одна модель, которую можно купить новой. Главное слабое место — батарея: очки с полноценным Android работают от 30 минут до 2 часов.</p>
+    <ul>
+      <li><span class="dot ok">✓</span><span><b>Если провод к блоку в кармане не мешает — XREAL Aura.</b> Единственная продающаяся модель с Google Play: ИИ-приложения ставятся из него, как на телефоне. Цветной экран, динамики, около 2 часов работы. В Рио — $2&nbsp;447.</span></li>
+      <li><span class="dot wait">⏳</span><span><b>Если нужно именно без провода — ждать INMO Future.</b> Android 14, цветной экран, динамики, всё внутри очков. Международная версия пока только на предзаказе за $799, даты нет. Про Google Play и время работы INMO ещё не сообщила.</span></li>
+      <li><span class="dot warn">!</span><span><b>INMO Air 3</b> подходила по всем пунктам, кроме батареи, но её сняли с производства.</span></li>
+      <li><span class="dot no">✕</span><span><b>RayNeo X3 Pro</b> без провода, но приложения на неё ставятся только с компьютера, встроен один Gemini, а батареи хватает примерно на 30 минут.</span></li>
+    </ul>
+  </div>
+
+  <div class="legend rise d2"><span><span class="dot ok">✓</span>есть</span><span><span class="dot warn">≈</span>частично</span><span><span class="dot no">✕</span>нет</span><span><span class="dot wait">?</span>пока неизвестно</span></div>
+
+  <div class="fit-grid">
+    <article class="fit best rise">
+      <div class="fit-top">
+        <div class="fit-ph"><img src="img/aura-1.jpg" alt="Очки XREAL Aura" width="1100" height="1100" loading="lazy"></div>
+        <div><span class="pill ok">✓ Ближе всех · можно заказать в Рио</span><div class="brand" style="margin-top:8px">XREAL × Google</div><h3 style="margin-top:2px">XREAL Aura</h3></div>
+      </div>
+      <ul class="crit">
+        <li><span class="dot ok">✓</span><span><b>Цветной экран.</b> Micro-OLED в обеих линзах, поле зрения 70°.</span></li>
+        <li><span class="dot ok">✓</span><span><b>Android-приложения.</b> Android XR с Google Play.</span></li>
+        <li><span class="dot no">✕</span><span><b>Без провода — нет.</b> Очки на кабеле к блоку с батареей (265&nbsp;г), блок носят в кармане.</span></li>
+        <li><span class="dot ok">✓</span><span><b>Динамики</b> у каждого уха, уши остаются открытыми.</span></li>
+        <li><span class="dot warn">≈</span><span><b>Время работы — около 2 часов.</b> В тестах TechRadar — 2&nbsp;ч 12&nbsp;мин и 2&nbsp;ч.</span></li>
+        <li><span class="dot ok">✓</span><span><b>Разные ИИ.</b> Gemini встроен, остальные ИИ-приложения ставятся из Google Play.</span></li>
+      </ul>
+      <div class="fit-foot">
+        <div class="fit-price">$1&nbsp;099 в США · $2&nbsp;447 в Рио<small>В Рио — у BR Metaverso (R$&nbsp;13&nbsp;897), доставка бесплатная.</small></div>
+        <div class="btns"><a class="btn primary" href="#aura">Подробнее и где купить</a></div>
+      </div>
+    </article>
+    <article class="fit rise">
+      <div class="fit-top">
+        <div class="fit-ph"><img src="img/future-1.jpg" alt="Очки INMO Future" width="1100" height="1100" loading="lazy"></div>
+        <div><span class="pill wait">⏳ Предзаказ, даты отправки нет</span><div class="brand" style="margin-top:8px">INMO</div><h3 style="margin-top:2px">INMO Future</h3></div>
+      </div>
+      <ul class="crit">
+        <li><span class="dot ok">✓</span><span><b>Цветной экран.</b> 1080p в обеих линзах, 120&nbsp;Гц, поле зрения 36°.</span></li>
+        <li><span class="dot ok">✓</span><span><b>Android 14</b> работает прямо на очках.</span></li>
+        <li><span class="dot ok">✓</span><span><b>Без провода.</b> Всё внутри очков (125&nbsp;г), есть тихий вентилятор от перегрева.</span></li>
+        <li><span class="dot ok">✓</span><span><b>Два стереодинамика</b> и четыре микрофона.</span></li>
+        <li><span class="dot wait">?</span><span><b>Время работы неизвестно.</b> Батарея 880&nbsp;мА·ч, сколько часов — INMO не сообщает, обзоров ещё нет.</span></li>
+        <li><span class="dot wait">?</span><span><b>Разные ИИ — пока неизвестно.</b> Будет ли Google Play в международной версии, INMO не пишет. У прошлой модели, Air&nbsp;3, он был.</span></li>
+      </ul>
+      <div class="fit-foot">
+        <div class="fit-price">Предзаказ: депозит $30, цена $799<small>В Китае продаётся с ноября 2026 года за $900 (¥5&nbsp;999).</small></div>
+        <div class="btns"><a class="btn" href="https://www.inmo.com/pages/inmo-future" target="_blank" rel="noopener">Страница INMO Future</a></div>
+      </div>
+    </article>
+    <article class="fit rise">
+      <div class="fit-top">
+        <div class="fit-ph cover"><img src="img/air3-1.jpg" alt="Человек в очках INMO Air 3" width="800" height="511" loading="lazy"></div>
+        <div><span class="pill warn">! Сняли с производства</span><div class="brand" style="margin-top:8px">INMO</div><h3 style="margin-top:2px">INMO Air 3</h3></div>
+      </div>
+      <ul class="crit">
+        <li><span class="dot ok">✓</span><span><b>Цветной экран</b> 1080p в обеих линзах. Яркость 600&nbsp;нит — на ярком солнце не видно.</span></li>
+        <li><span class="dot ok">✓</span><span><b>Android 14 с Google Play</b> и Chrome.</span></li>
+        <li><span class="dot ok">✓</span><span><b>Без провода.</b> Всё внутри очков.</span></li>
+        <li><span class="dot ok">✓</span><span><b>Два динамика.</b> Звук, по отзыву обозревателя, слабоватый.</span></li>
+        <li><span class="dot no">✕</span><span><b>Время работы — 1–1,5 часа.</b> Экран работал 60–90 минут в обзоре Android Faithful; INMO обещала до 2 часов.</span></li>
+        <li><span class="dot ok">✓</span><span><b>Разные ИИ.</b> ИИ-приложения ставятся из Google Play — обозреватель поставил Gemini.</span></li>
+      </ul>
+      <div class="fit-foot">
+        <div class="fit-price">Только у частных продавцов<small>В сентябре 2026 года их отзывали в США: левая дужка могла перегреваться.</small></div>
+        <div class="btns"><a class="btn" href="https://www.ebay.com/sch/i.html?_nkw=inmo+air3" target="_blank" rel="noopener">Поиск на eBay</a></div>
+      </div>
+    </article>
+    <article class="fit rise">
+      <div class="fit-top">
+        <div class="fit-ph"><img src="img/rayneo-1.jpg" alt="Очки RayNeo X3 Pro" width="1100" height="1100" loading="lazy"></div>
+        <div><span class="pill no">✕ Мешают приложения и батарея</span><div class="brand" style="margin-top:8px">RayNeo</div><h3 style="margin-top:2px">RayNeo X3 Pro</h3></div>
+      </div>
+      <ul class="crit">
+        <li><span class="dot ok">✓</span><span><b>Цветной экран</b> MicroLED в обеих линзах, до 6&nbsp;000&nbsp;нит — видно на солнце.</span></li>
+        <li><span class="dot warn">≈</span><span><b>Android, но без Google Play.</b> RayNeo пишет, что в пользовательской версии нельзя ставить сторонние приложения напрямую — только с компьютера через ADB. У обозревателя Gizmodo поставить нужные приложения так и не вышло.</span></li>
+        <li><span class="dot ok">✓</span><span><b>Без провода.</b> </span></li>
+        <li><span class="dot ok">✓</span><span><b>Четыре динамика</b> — звук хвалят в обзорах.</span></li>
+        <li><span class="dot no">✕</span><span><b>Время работы — около 30 минут.</b> RayNeo обещает до 5 часов, но в обзоре Android Central больше 30 минут не вышло, видео — 36 минут.</span></li>
+        <li><span class="dot no">✕</span><span><b>Разные ИИ — нет.</b> Встроен только Gemini.</span></li>
+      </ul>
+      <div class="fit-foot">
+        <div class="fit-price">$1&nbsp;299 в США<small>В Бразилию не доставляют.</small></div>
+        <div class="btns"><a class="btn" href="#rayneo">Подробнее</a></div>
+      </div>
+    </article>
+  </div>
+
+  <div class="note no fit-rest rise"><b>Остальные модели на странице не подходят</b>
+    <ul>
+      <li>Meta Ray-Ban Display — не Android, помощник только Meta AI.</li>
+      <li>Snap Specs — своя система Snap OS, не Android.</li>
+      <li>Brilliant Labs Halo — не Android, только свои мини-приложения.</li>
+      <li>Rokid Glasses, INMO GO3 и Even G2 — экран зелёный, не цветной.</li>
+      <li>Rokid Color — цветной экран, но своя система, не Android. В Китае начнут отправлять в апреле 2027 года.</li>
+    </ul>
+  </div>
+  <p class="fineprint rise">Работу конкретных ИИ-приложений — ChatGPT, Claude и других — на этих очках я не проверяла: обзоры подтверждают только Gemini. Юани пересчитаны по курсу ЕЦБ на 30.12.2026: ¥1 = $0,1501.</p>
+</section>
+
+<section id="rio">
+  <div class="verdict ok rise">
     <p class="big">Коротко: в Рио можно заказать шесть моделей — Meta Ray-Ban Display, XREAL Aura, Rokid Glasses, INMO GO3, Even G2 и Brilliant Labs Halo.</p>
     <ul>
       <li><span class="dot ok">✓</span><span>Пять из них есть у бразильского магазина <b>BR Metaverso</b>, доставка в Рио бесплатная (проверено в корзине). Но очки везут под заказ, и они в 1,5–2,3 раза дороже, чем в США.</span></li>
@@ -194,7 +329,7 @@ section>.fineprint{margin-top:12px}
       <li><span class="dot warn">!</span><span><b>INMO Air 3</b> и <b>Vuzix Blade 2</b> сняли с производства — купить можно только у частных продавцов.</span></li>
     </ul>
   </div>
-</header>
+</section>
 
 <section id="pick">
   <div class="check-head">
@@ -645,7 +780,7 @@ section>.fineprint{margin-top:12px}
 </section>
 
 <footer>
-  Цены и наличие проверены 30 декабря 2026 года. Реалы пересчитаны по курсу ЦБ Бразилии (PTAX, продажа) на 29.12.2026: $1 = R$&nbsp;5,6797. Перед заказом проверьте цену на странице магазина.<br>
+  Цены и наличие проверены 30–31 декабря 2026 года. Реалы пересчитаны по курсу ЦБ Бразилии (PTAX, продажа) на 29.12.2026: $1 = R$&nbsp;5,6797. Перед заказом проверьте цену на странице магазина.<br>
   Фото — с официальных сайтов Meta, XREAL, Snap, RayNeo, Rokid, Brilliant Labs, INMO и Even Realities. Стикер: «Nobody puts Penny in a box but Penny», автор Billie Grace Ward, <a href="https://commons.wikimedia.org/wiki/File:Nobody_puts_Penny_in_a_box_but_Penny_(26040109331)_(2016;_cropped_2024).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY 2.0.
 </footer>
 </div>
